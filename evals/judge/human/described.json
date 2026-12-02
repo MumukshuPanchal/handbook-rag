@@ -1,0 +1,201 @@
+{
+  "how": "One model session read the README, the documents under docs/, the cards and rubrics under evals/ and the CHANGELOG, on 2 December 2026, for each statement and answer on which a judge's saved verdict differs from the set's label, the set's readers split, or the set says unclear. It counts one as described when a reader of the passage could tell, from what the labelling page shows of the item (its question, its statements and passages, or its reference answer and answer), that the passage is about it, and the passage says or implies how the set, a reader or a judge labelled it. A passage that names an item only by its id, which the page does not show, is not counted. No person checked this judgement. The files of the runs, such as disagreements.jsonl, are not prose and are not counted here: every item on which a judge differs from the set is in its check's file.",
+  "units": [
+    {
+      "part": "support",
+      "case": "b09",
+      "statement": 2,
+      "where": [
+        {
+          "file": "evals/judge/README.md",
+          "words": "an answer that left out \"except in the circumstances set out below\""
+        }
+      ]
+    },
+    {
+      "part": "support",
+      "case": "b09-v1",
+      "statement": 2,
+      "where": [
+        {
+          "file": "evals/judge/README.md",
+          "words": "an answer that left out \"except in the circumstances set out below\""
+        },
+        {
+          "file": "evals/judge/README.md",
+          "words": "Two of them also appear in a copy"
+        }
+      ]
+    },
+    {
+      "part": "support",
+      "case": "b15",
+      "statement": 1,
+      "where": [
+        {
+          "file": "evals/judge/README.md",
+          "words": "one that left out that a pension plan is for full-time staff"
+        }
+      ]
+    },
+    {
+      "part": "support",
+      "case": "q027-v1",
+      "statement": 1,
+      "where": []
+    },
+    {
+      "part": "support",
+      "case": "q062",
+      "statement": 1,
+      "where": [
+        {
+          "file": "docs/evaluation.md",
+          "words": "the question is \"What should a people manager set up in Workday before going on an extended absence?\""
+        },
+        {
+          "file": "docs/evaluation.md",
+          "words": "The label, supported by both readers, follows the rubric."
+        }
+      ]
+    },
+    {
+      "part": "support",
+      "case": "q092",
+      "statement": 2,
+      "where": [
+        {
+          "file": "docs/evaluation.md",
+          "words": "The judge called \"The handbook does not cover any additional data sources beyond these.\" unsupported"
+        }
+      ]
+    },
+    {
+      "part": "support",
+      "case": "q096",
+      "statement": 1,
+      "where": [
+        {
+          "file": "evals/judge/rubric.md",
+          "words": "(\"the card must be issued in the United States to link it\")"
+        }
+      ],
+      "never_drawn": "The rubric the page shows uses its words, 6 in a row, so it is never drawn, nor any statement or answer of its question."
+    },
+    {
+      "part": "support",
+      "case": "q104",
+      "statement": 3,
+      "where": [
+        {
+          "file": "docs/evaluation.md",
+          "words": "The answer has nine statements, the third of which holds a lead-in and the first item of a list."
+        }
+      ]
+    },
+    {
+      "part": "support",
+      "case": "q104",
+      "statement": 8,
+      "where": [
+        {
+          "file": "docs/evaluation.md",
+          "words": "version 2 faults it because its passage asks for the link in the calendar invite \"of the 1:1 meeting\""
+        },
+        {
+          "file": "evals/judge/README.md",
+          "words": "one that applied a rule about one kind of meeting to another"
+        }
+      ]
+    },
+    {
+      "part": "support",
+      "case": "q104-v1",
+      "statement": 8,
+      "where": [
+        {
+          "file": "docs/evaluation.md",
+          "words": "It passes the same statement in the copy `q104-v1`, with the same question and passages."
+        },
+        {
+          "file": "docs/evaluation.md",
+          "words": "version 2 faults it because its passage asks for the link in the calendar invite \"of the 1:1 meeting\""
+        }
+      ]
+    },
+    {
+      "part": "support",
+      "case": "q112",
+      "statement": 2,
+      "where": [
+        {
+          "file": "evals/judge/README.md",
+          "words": "The statement says what the handbook does not specify and adds one fact, which its cited passage backs."
+        }
+      ]
+    },
+    {
+      "part": "support",
+      "case": "q131",
+      "statement": 2,
+      "where": [
+        {
+          "file": "docs/evaluation.md",
+          "words": "In `q131` the question names \"GitLab's production environment\" and statement 1 names it too"
+        },
+        {
+          "file": "docs/evaluation.md",
+          "words": "The label is supported, by both readers."
+        }
+      ]
+    },
+    {
+      "part": "support",
+      "case": "u004",
+      "statement": 2,
+      "where": [
+        {
+          "file": "docs/evaluation.md",
+          "words": "\"the specific monetary amount allocated is not provided in the handbook\""
+        }
+      ]
+    },
+    {
+      "part": "correct",
+      "case": "q051-v1",
+      "statement": 1,
+      "where": [
+        {
+          "file": "docs/evaluation.md",
+          "words": "A list of six countries had one removed, and the judge wrote that the answer \"lists all the correct countries\"."
+        },
+        {
+          "file": "README.md",
+          "words": "The one planted fault it missed is an answer with one item of a list removed."
+        }
+      ]
+    },
+    {
+      "part": "correct",
+      "case": "q062",
+      "statement": 1,
+      "where": [
+        {
+          "file": "README.md",
+          "words": "Two are answers the second judge called `partial` for leaving out a next step the question did not ask for; the readers who labelled them called both correct."
+        }
+      ]
+    },
+    {
+      "part": "correct",
+      "case": "q124",
+      "statement": 1,
+      "where": [
+        {
+          "file": "docs/evaluation.md",
+          "words": "One was asked which macro to reply with, gave it, and left out that the ticket is then set to On-Hold."
+        }
+      ]
+    }
+  ]
+}
